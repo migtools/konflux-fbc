@@ -1,0 +1,390 @@
+---
+defaultChannel: release-v1.8
+icon:
+  base64data: PHN2ZyBpZD0iTGF5ZXJfMSIgZGF0YS1uYW1lPSJMYXllciAxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxOTIgMTQ1Ij48ZGVmcz48c3R5bGU+LmNscy0xe2ZpbGw6I2UwMDt9PC9zdHlsZT48L2RlZnM+PHRpdGxlPlJlZEhhdC1Mb2dvLUhhdC1Db2xvcjwvdGl0bGU+PHBhdGggZD0iTTE1Ny43Nyw2Mi42MWExNCwxNCwwLDAsMSwuMzEsMy40MmMwLDE0Ljg4LTE4LjEsMTcuNDYtMzAuNjEsMTcuNDZDNzguODMsODMuNDksNDIuNTMsNTMuMjYsNDIuNTMsNDRhNi40Myw2LjQzLDAsMCwxLC4yMi0xLjk0bC0zLjY2LDkuMDZhMTguNDUsMTguNDUsMCwwLDAtMS41MSw3LjMzYzAsMTguMTEsNDEsNDUuNDgsODcuNzQsNDUuNDgsMjAuNjksMCwzNi40My03Ljc2LDM2LjQzLTIxLjc3LDAtMS4wOCwwLTEuOTQtMS43My0xMC4xM1oiLz48cGF0aCBjbGFzcz0iY2xzLTEiIGQ9Ik0xMjcuNDcsODMuNDljMTIuNTEsMCwzMC42MS0yLjU4LDMwLjYxLTE3LjQ2YTE0LDE0LDAsMCwwLS4zMS0zLjQybC03LjQ1LTMyLjM2Yy0xLjcyLTcuMTItMy4yMy0xMC4zNS0xNS43My0xNi42QzEyNC44OSw4LjY5LDEwMy43Ni41LDk3LjUxLjUsOTEuNjkuNSw5MCw4LDgzLjA2LDhjLTYuNjgsMC0xMS42NC01LjYtMTcuODktNS42LTYsMC05LjkxLDQuMDktMTIuOTMsMTIuNSwwLDAtOC40MSwyMy43Mi05LjQ5LDI3LjE2QTYuNDMsNi40MywwLDAsMCw0Mi41Myw0NGMwLDkuMjIsMzYuMywzOS40NSw4NC45NCwzOS40NU0xNjAsNzIuMDdjMS43Myw4LjE5LDEuNzMsOS4wNSwxLjczLDEwLjEzLDAsMTQtMTUuNzQsMjEuNzctMzYuNDMsMjEuNzdDNzguNTQsMTA0LDM3LjU4LDc2LjYsMzcuNTgsNTguNDlhMTguNDUsMTguNDUsMCwwLDEsMS41MS03LjMzQzIyLjI3LDUyLC41LDU1LC41LDc0LjIyYzAsMzEuNDgsNzQuNTksNzAuMjgsMTMzLjY1LDcwLjI4LDQ1LjI4LDAsNTYuNy0yMC40OCw1Ni43LTM2LjY1LDAtMTIuNzItMTEtMjcuMTYtMzAuODMtMzUuNzgiLz48L3N2Zz4=
+  mediatype: image/svg+xml
+name: mtc-operator
+schema: olm.package
+---
+entries:
+- name: mtc-operator.v1.8.9
+  skipRange: '>=1.5.0 <1.8.9'
+  skips:
+  - mtc-operator.v1.8.7
+  - mtc-operator.v1.8.6
+  - mtc-operator.v1.8.0
+  - mtc-operator.v1.8.8
+  - mtc-operator.v1.8.5
+  - mtc-operator.v1.8.4
+  - mtc-operator.v1.8.3
+  - mtc-operator.v1.8.2
+  - mtc-operator.v1.8.1
+name: release-v1.8
+package: mtc-operator
+schema: olm.channel
+---
+image: registry.redhat.io/rhmtc/openshift-migration-operator-bundle@sha256:26bb95cc67774afd8a6d0c40fdddbf8d9b0b8b1d54b621917535c4a30081786e
+name: mtc-operator.v1.8.9
+package: mtc-operator
+properties:
+- type: olm.gvk
+  value:
+    group: migration.openshift.io
+    kind: DirectImageMigration
+    version: v1alpha1
+- type: olm.gvk
+  value:
+    group: migration.openshift.io
+    kind: DirectImageStreamMigration
+    version: v1alpha1
+- type: olm.gvk
+  value:
+    group: migration.openshift.io
+    kind: DirectVolumeMigration
+    version: v1alpha1
+- type: olm.gvk
+  value:
+    group: migration.openshift.io
+    kind: DirectVolumeMigrationProgress
+    version: v1alpha1
+- type: olm.gvk
+  value:
+    group: migration.openshift.io
+    kind: MigAnalytic
+    version: v1alpha1
+- type: olm.gvk
+  value:
+    group: migration.openshift.io
+    kind: MigCluster
+    version: v1alpha1
+- type: olm.gvk
+  value:
+    group: migration.openshift.io
+    kind: MigHook
+    version: v1alpha1
+- type: olm.gvk
+  value:
+    group: migration.openshift.io
+    kind: MigMigration
+    version: v1alpha1
+- type: olm.gvk
+  value:
+    group: migration.openshift.io
+    kind: MigPlan
+    version: v1alpha1
+- type: olm.gvk
+  value:
+    group: migration.openshift.io
+    kind: MigStorage
+    version: v1alpha1
+- type: olm.gvk
+  value:
+    group: migration.openshift.io
+    kind: MigrationController
+    version: v1alpha1
+- type: olm.package
+  value:
+    packageName: mtc-operator
+    version: 1.8.9
+- type: olm.package.required
+  value:
+    packageName: redhat-oadp-operator
+    versionRange: '>=1.2.3 <1.6.0'
+- type: olm.csv.metadata
+  value:
+    annotations:
+      alm-examples: |-
+        [
+          {
+              "apiVersion": "migration.openshift.io/v1alpha1",
+              "kind": "MigrationController",
+              "metadata": {
+                "name": "migration-controller",
+                "namespace": "openshift-migration"
+              },
+              "spec": {
+                "azure_resource_group": "",
+                "cluster_name": "host",
+                "migration_velero": true,
+                "migration_controller": true,
+                "migration_ui": true,
+                "migration_log_reader": true,
+                "olm_managed": true,
+                "restic_timeout": "1h",
+                "mig_pv_limit": "100",
+                "mig_pod_limit": "100",
+                "mig_namespace_limit": "10"
+              }
+          },
+          {
+              "apiVersion": "migration.openshift.io/v1alpha1",
+              "kind": "DirectImageMigration",
+              "metadata": {
+                "name": "directimagemigration",
+                "namespace": "openshift-migration"
+              },
+              "spec": {}
+          },
+          {
+              "apiVersion": "migration.openshift.io/v1alpha1",
+              "kind": "DirectImageStreamMigration",
+              "metadata": {
+                "name": "directimagestreammigration",
+                "namespace": "openshift-migration"
+              },
+              "spec": {}
+          },
+          {
+              "apiVersion": "migration.openshift.io/v1alpha1",
+              "kind": "MigAnalytic",
+              "metadata": {
+                "name": "host",
+                "namespace": "openshift-migration"
+              },
+              "spec": {
+                "plan": {
+                  "name": "foo",
+                  "namespace": "openshift-migration"
+                },
+                "analyzeK8SResources": true,
+                "analyzeImageCount": true,
+                "analyzePVCapacity": true
+              }
+          },
+          {
+              "apiVersion": "migration.openshift.io/v1alpha1",
+              "kind": "MigCluster",
+              "metadata": {
+                "name": "host",
+                "namespace": "openshift-migration"
+              },
+              "spec": {}
+          },
+          {
+              "apiVersion": "migration.openshift.io/v1alpha1",
+              "kind": "DirectVolumeMigration",
+              "metadata": {
+                "name": "direct",
+                "namespace": "openshift-migration"
+              },
+              "spec": {}
+          },
+          {
+              "apiVersion": "migration.openshift.io/v1alpha1",
+                  "kind": "DirectVolumeMigrationProgress",
+                  "metadata": {
+                    "name": "direct-progress",
+                    "namespace": "openshift-migration"
+                  },
+                  "spec": {}
+          },
+          {
+              "apiVersion": "migration.openshift.io/v1alpha1",
+              "kind": "MigPlan",
+              "metadata": {
+                "name": "migplan",
+                "namespace": "openshift-migration"
+              },
+              "spec": {}
+          },
+          {
+              "apiVersion": "migration.openshift.io/v1alpha1",
+              "kind": "MigMigration",
+              "metadata": {
+                "name": "migmigration",
+                "namespace": "openshift-migration"
+              },
+              "spec": {}
+          },
+          {
+              "apiVersion": "migration.openshift.io/v1alpha1",
+              "kind": "MigStorage",
+              "metadata": {
+                "name": "migstorage",
+                "namespace": "openshift-migration"
+              },
+              "spec": {}
+          }
+        ]
+      capabilities: Seamless Upgrades
+      categories: OpenShift Optional, Modernization & Migration
+      certified: "false"
+      containerImage: registry.redhat.io/rhmtc/openshift-migration-rhel8-operator@sha256:f820b9dd6cf0e7410d1f47c06e15e767a16df4bc86b7fc1707ddf34506ad0b66
+      createdAt: "2025-08-07T14:35:45Z"
+      description: Facilitates migration of container workloads from OpenShift 3.x
+        to OpenShift 4.x
+      features.operators.openshift.io/cnf: "false"
+      features.operators.openshift.io/cni: "false"
+      features.operators.openshift.io/csi: "false"
+      features.operators.openshift.io/disconnected: "true"
+      features.operators.openshift.io/fips-compliant: "true"
+      features.operators.openshift.io/proxy-aware: "false"
+      features.operators.openshift.io/tls-profiles: "false"
+      features.operators.openshift.io/token-auth-aws: "false"
+      features.operators.openshift.io/token-auth-azure: "false"
+      features.operators.openshift.io/token-auth-gcp: "false"
+      olm.skipRange: '>=1.5.0 <1.8.9'
+      operatorframework.io/cluster-monitoring: "true"
+      operatorframework.io/suggested-namespace: openshift-migration
+      operators.openshift.io/infrastructure-features: '["Disconnected"]'
+      operators.openshift.io/must-gather-image: registry.redhat.io/rhmtc/openshift-migration-must-gather-rhel8@sha256:5630ac927f10c8bff52b740043f024bda7694a3fb3190cc84d1938ef23d78366
+      operators.openshift.io/valid-subscription: '["OpenShift Container Platform",
+        "OpenShift Platform Plus"]'
+      repository: https://github.com/konveyor/mig-operator
+      support: Red Hat
+    apiServiceDefinitions: {}
+    crdDescriptions:
+      owned:
+      - description: a request to migrate PVCs from a set of namespaces directly to
+          a target
+        displayName: DirectVolumeMigration
+        kind: DirectVolumeMigration
+        name: directvolumemigrations.migration.openshift.io
+        version: v1alpha1
+      - description: a request to migrate watch the progress of rsync pod migrating
+          a PVC to a target
+        displayName: DirectVolumeMigrationProgress
+        kind: DirectVolumeMigrationProgress
+        name: directvolumemigrationprogresses.migration.openshift.io
+        version: v1alpha1
+      - description: a request to migrate local images from a set of namespaces directly
+          to a target
+        displayName: DirectImageMigration
+        kind: DirectImageMigration
+        name: directimagemigrations.migration.openshift.io
+        version: v1alpha1
+      - description: a request to migrate local images from a single imagestream directly
+          to a target
+        displayName: DirectImageStreamMigration
+        kind: DirectImageStreamMigration
+        name: directimagestreammigrations.migration.openshift.io
+        version: v1alpha1
+      - description: A request to Analyze a MigPlan and its namespaces
+        displayName: MigAnalytic
+        kind: MigAnalytic
+        name: miganalytics.migration.openshift.io
+        version: v1alpha1
+      - description: A cluster defined for migration
+        displayName: MigCluster
+        kind: MigCluster
+        name: migclusters.migration.openshift.io
+        version: v1alpha1
+      - description: A migration process
+        displayName: MigMigration
+        kind: MigMigration
+        name: migmigrations.migration.openshift.io
+        version: v1alpha1
+      - description: A migration plan
+        displayName: MigPlan
+        kind: MigPlan
+        name: migplans.migration.openshift.io
+        version: v1alpha1
+      - description: A migration contoller deployment
+        displayName: MigrationController
+        kind: MigrationController
+        name: migrationcontrollers.migration.openshift.io
+        resources:
+        - kind: MigCluster
+          name: ""
+          version: migration.openshift.io/v1alpha1
+        - kind: Secret
+          name: ""
+          version: v1
+        - kind: Service
+          name: ""
+          version: v1
+        - kind: Deployment
+          name: ""
+          version: apps/v1
+        - kind: ConfigMap
+          name: ""
+          version: v1
+        - kind: OAuthClient
+          name: ""
+          version: oauth.openshift.io/v1
+        - kind: Route
+          name: ""
+          version: route.openshift.io/v1
+        - kind: Daemonset
+          name: ""
+          version: apps/v1
+        version: v1alpha1
+      - description: A migration hook
+        displayName: MigHook
+        kind: MigHook
+        name: mighooks.migration.openshift.io
+        version: v1alpha1
+      - description: A migration storage location
+        displayName: MigStorage
+        kind: MigStorage
+        name: migstorages.migration.openshift.io
+        version: v1alpha1
+    description: |-
+      The Migration Toolkit for Containers Operator enables installation of the application migration tool components.
+
+      After you have installed the Operator, you can install components by creating a MigrationController CR.
+
+      By default, the Operator installs the following components on an OpenShift Container Platform 4 target cluster:
+
+      * velero and restic, to back up data on the source cluster and restore it on the target cluster
+      * mig-controller, to coordinate the backup and restore processes
+      * mig-ui, the web console for managing migrations
+
+      If you experience any issues or have feature requests, please file an [issue](https://github.com/konveyor/mig-operator/issues)
+
+      For more information, see the [OpenShift Container Platform Migration Guide](https://docs.openshift.com/container-platform/latest/migration_toolkit_for_containers/about-mtc.html).
+    displayName: Migration Toolkit for Containers Operator
+    installModes:
+    - supported: true
+      type: OwnNamespace
+    - supported: false
+      type: SingleNamespace
+    - supported: false
+      type: MultiNamespace
+    - supported: false
+      type: AllNamespaces
+    keywords:
+    - migration
+    - crane
+    - mtc
+    links:
+    - name: Migrations
+      url: https://github.com/konveyor/mig-controller
+    - name: Documentation
+      url: https://docs.openshift.com/container-platform/latest/migration_toolkit_for_containers/about-mtc.html
+    - name: Crane Operator
+      url: https://github.com/konveyor/mig-operator
+    maintainers:
+    - email: openshift-operators@redhat.com
+      name: Red Hat
+    maturity: alpha
+    provider:
+      name: Red Hat
+relatedImages:
+- image: registry.redhat.io/rhmtc/openshift-migration-controller-rhel8@sha256:fbaba7a0521817785d3fc123dc26e4ced78d4e3792aa9b4c20d6eda6af1e51d7
+  name: controller
+- image: registry.redhat.io/rhmtc/openshift-migration-hook-runner-rhel8@sha256:f0649114407c523761dcf433cf2b755dc9b0bbf79e91f322bc7912f33ccbc8d8
+  name: hook_runner
+- image: registry.redhat.io/rhmtc/openshift-migration-log-reader-rhel8@sha256:2144abe540d6b0cf02ed7a9530cf4cc918fe9efa98591a203b6ac83506017fb7
+  name: log_reader
+- image: registry.redhat.io/rhmtc/openshift-migration-must-gather-rhel8@sha256:5630ac927f10c8bff52b740043f024bda7694a3fb3190cc84d1938ef23d78366
+  name: must_gather
+- image: registry.redhat.io/rhmtc/openshift-migration-must-gather-rhel8@sha256:5630ac927f10c8bff52b740043f024bda7694a3fb3190cc84d1938ef23d78366
+  name: openshift-migration-must-gather-rhel8-5630ac927f10c8bff52b740043f024bda7694a3fb3190cc84d1938ef23d78366-annotation
+- image: registry.redhat.io/rhmtc/openshift-migration-openvpn-rhel8@sha256:c4088bf4a520d892a65aff46f95ba7ce4f320698a476dc70bbcfe49008862e6f
+  name: openvpn
+- image: registry.redhat.io/rhmtc/openshift-migration-registry-rhel8@sha256:ed80b1e4e450071b891e2c4fe21be98b30b55e407d4a1aee27acde148464ec4d
+  name: registry
+- image: registry.redhat.io/rhmtc/openshift-migration-rhel8-operator@sha256:f820b9dd6cf0e7410d1f47c06e15e767a16df4bc86b7fc1707ddf34506ad0b66
+  name: openshift-migration-rhel8-operator-f820b9dd6cf0e7410d1f47c06e15e767a16df4bc86b7fc1707ddf34506ad0b66-annotation
+- image: registry.redhat.io/rhmtc/openshift-migration-rhel8-operator@sha256:f820b9dd6cf0e7410d1f47c06e15e767a16df4bc86b7fc1707ddf34506ad0b66
+  name: operator
+- image: registry.redhat.io/rhmtc/openshift-migration-rsync-transfer-rhel8@sha256:7d9649b61e427827f9a9b49596ebbfdadca7376eea83e3a4917536ed1057fe44
+  name: rsync_transfer
+- image: registry.redhat.io/rhmtc/openshift-migration-ui-rhel8@sha256:f08dd2d7a10ea69b7fa70a567eadfd4d307dff4e603ee0acffff8db2e9ef7c50
+  name: ui
+- image: registry.redhat.io/rhmtc/openshift-migration-velero-plugin-for-mtc-rhel8@sha256:3ced13843350d6043e656f67f76bedeffbf61ba5d01d98e4d55f4f192fbea706
+  name: plugin_for_mtc
+- image: registry.redhat.io/rhmtc/openshift-migration-operator-bundle@sha256:26bb95cc67774afd8a6d0c40fdddbf8d9b0b8b1d54b621917535c4a30081786e
+  name: ""
+schema: olm.bundle
